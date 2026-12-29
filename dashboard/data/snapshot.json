@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:58:37Z",
+  "generated_at": "2026-12-29T16:30:32Z",
   "repo": "MichaelaIsaacs/pq-adbc-advisor",
   "reach": {},
   "resolution": {},
@@ -11,15 +11,10 @@
   "state_backends": [],
   "first_vs_return": [],
   "github": {
-    "clones_14d": 241,
-    "unique_cloners_14d": 111
+    "clones_14d": 184,
+    "unique_cloners_14d": 83
   },
   "clones_history": [
-    {
-      "timestamp": "2026-12-14T00:00:00Z",
-      "count": 64,
-      "uniques": 33
-    },
     {
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 16,
@@ -84,6 +79,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 9,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 7,
+      "uniques": 6
     }
   ],
   "releases": [
